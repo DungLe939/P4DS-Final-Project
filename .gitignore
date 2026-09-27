@@ -1,0 +1,35 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# === Môi trường ảo (Virtual Environment) ===
+venv/
+env/
+.env/
+.venv/
+
+# === Jupyter Notebook ===
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# === Hệ điều hành ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Dữ liệu tạm / Output ===
+*.log
+*.tmp
+*.bak
+
+# === Kaggle ===
+dataset.zip
