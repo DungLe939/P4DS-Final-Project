@@ -16,54 +16,49 @@ nbdime không thay thế Git, không đổi định dạng `.ipynb` và không t
 xem commit trên GitHub. Tích hợp dưới đây áp dụng cho Git chạy trên máy đã cài đặt;
 thao tác merge trên website GitHub không chạy cấu hình nbdime của máy cá nhân.
 
-## 2. Cài đặt một lần trên máy mỗi thành viên
+## 2. Bật một lần trên máy mỗi thành viên
 
-Chạy các lệnh từ thư mục gốc `P4DS-Final-Project`. Nếu đã có môi trường ảo cho
-đồ án thì kích hoạt môi trường đó, không cần tạo lại.
+Nhóm sử dụng môi trường Conda **`min_ds-env`**, có sẵn Python **3.11.5** và
+**nbdime 3.2.1**. Cấu hình môi trường được lưu ở `environment.yml` tại thư mục
+gốc repo. Không cần tạo thêm `.venv` hoặc cài/nâng cấp nbdime bằng pip.
 
-**macOS / Linux:**
+Chạy từ thư mục gốc `P4DS-Final-Project`. Nếu đã có `min_ds-env`, chỉ cần:
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements-dev.txt
+conda activate min_ds-env
 nbdime config-git --enable
 ```
 
-**Windows PowerShell:**
+Nếu chưa có môi trường, tạo một lần từ cấu hình chung rồi bật tích hợp:
 
-```powershell
-py -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements-dev.txt
+```bash
+conda env create -f environment.yml
+conda activate min_ds-env
 nbdime config-git --enable
 ```
 
-Nếu PowerShell chặn kích hoạt, có thể dùng Command Prompt với
-`.venv\Scripts\activate.bat`, rồi chạy hai lệnh cài đặt/cấu hình ở trên.
-
-`requirements-dev.txt` chứa công cụ cộng tác notebook, không phải danh sách
-thư viện phục vụ phân tích dữ liệu.
+Các lệnh giống nhau trên macOS, Linux và Windows. Trên Windows, có thể dùng
+Anaconda Prompt / Miniconda Prompt để có sẵn lệnh `conda`.
 
 Lệnh `config-git` không có `--global` nên chỉ bật cho repo hiện tại. File
 `.gitattributes` trong repo khai báo dùng nbdime cho `*.ipynb`; cấu hình driver
 trong `.git/config` là cục bộ, không được push. Vì vậy **cả ba thành viên đều phải
-cài và chạy lệnh cấu hình**, kể cả sau khi đã pull `.gitattributes` về.
+có môi trường và chạy lệnh cấu hình**, kể cả sau khi đã pull `.gitattributes` về.
 
-Mỗi lần mở terminal mới, nhớ kích hoạt lại môi trường ảo trước khi dùng Git với
+Mỗi lần mở terminal mới, chạy `conda activate min_ds-env` trước khi dùng Git với
 notebook để Git tìm được các lệnh nbdime. Với Git trong ứng dụng GUI, ứng dụng
 cũng cần tìm được các lệnh này qua PATH; các ví dụ ở đây dùng terminal đã kích hoạt.
 
 Kiểm tra cấu hình:
 
 ```bash
-nbdime --version
+python -c "from importlib.metadata import version; print(version('nbdime'))"
 git config --local --get diff.jupyternotebook.command
 git config --local --get merge.jupyternotebook.driver
 git check-attr diff merge -- Final_Project.ipynb
 ```
 
-Hai thuộc tính cuối phải có giá trị `jupyternotebook`.
+Dòng đầu phải in `3.2.1`; hai thuộc tính cuối phải có giá trị `jupyternotebook`.
 
 ## 3. Xem thay đổi trước khi commit
 
@@ -104,9 +99,10 @@ Giữ các output cần thiết cho báo cáo; không bắt buộc xóa toàn b�
 Ví dụ Dũng đang ở nhánh `dungle939`, muốn lấy bản `main` mới nhất vào nhánh mình:
 
 1. Lưu và commit xong công việc hiện tại; `git status` cần sạch.
-2. Kích hoạt môi trường ảo, rồi chạy:
+2. Kích hoạt môi trường Conda, rồi chạy:
 
    ```bash
+   conda activate min_ds-env
    git switch dungle939
    git fetch origin
    git merge origin/main
@@ -152,12 +148,12 @@ dùng `git merge --abort`. Lệnh này chỉ dùng trong lúc merge chưa hoàn 
 
 | Hiện tượng | Cách xử lý |
 | --- | --- |
-| `nbdime: command not found` hoặc Git không tìm thấy `git-nbdiffdriver` / `git-nbmergedriver` | Kích hoạt đúng môi trường ảo và cài `python -m pip install -r requirements-dev.txt`. |
+| `nbdime: command not found` hoặc Git không tìm thấy `git-nbdiffdriver` / `git-nbmergedriver` | Chạy `conda activate min_ds-env`, rồi kiểm tra phiên bản theo mục 2. Nếu môi trường chưa tồn tại, tạo bằng `environment.yml`. |
 | Diff vẫn hiện JSON thô | Chạy lại `nbdime config-git --enable` trong repo và kiểm tra `git check-attr` như mục 2. |
 | Hai người sửa cùng cell vẫn bị conflict | Dùng mergetool ở mục 5 để chọn hoặc kết hợp nội dung. nbdime không thể tự quyết định ý nghĩa phân tích. |
 | Đã clone repo nhưng chưa có tích hợp | Mỗi máy cần tự cài và cấu hình; `.git/config` không được chia sẻ qua Git. |
 
-Muốn tắt tích hợp cục bộ, khi môi trường ảo đang kích hoạt và đang ở repo, chạy:
+Muốn tắt tích hợp cục bộ, khi `min_ds-env` đang kích hoạt và đang ở repo, chạy:
 
 ```bash
 nbdime config-git --disable

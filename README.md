@@ -90,8 +90,8 @@ P4DS-Final-Project/
 ## 🚀 Hướng dẫn cài đặt & chạy (Setup & Usage)
 
 ### Yêu cầu hệ thống
-- Python >= 3.9
-- Jupyter Notebook / JupyterLab
+- Conda (Miniconda hoặc Anaconda)
+- Môi trường chung `min_ds-env` trong `environment.yml` (Python 3.11.5)
 
 ### Cài đặt
 
@@ -100,19 +100,21 @@ P4DS-Final-Project/
 git clone https://github.com/DungLe939/P4DS-Final-Project.git
 cd P4DS-Final-Project
 
-# Tạo môi trường ảo (khuyến nghị)
-python -m venv venv
-source venv/bin/activate  # Linux/Mac
-# venv\Scripts\activate   # Windows
+# Chỉ tạo nếu máy chưa có môi trường min_ds-env
+conda env create -f environment.yml
 
-# Cài đặt các thư viện cần thiết
-pip install -r requirements.txt
+# Kích hoạt môi trường mỗi lần mở terminal mới
+conda activate min_ds-env
+
+# Bật diff/merge notebook bằng nbdime cho repo này (mỗi máy chạy một lần)
+nbdime config-git --enable
 ```
 
 ### Chạy Notebook
 
 ```bash
-jupyter notebook Final_Project.ipynb
+conda activate min_ds-env
+jupyter lab Final_Project.ipynb
 ```
 
 ---
