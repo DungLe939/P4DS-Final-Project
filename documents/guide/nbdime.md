@@ -1,5 +1,61 @@
 # Dùng nbdime trong đồ án P4DS
 
+**Đã cài nbdime rồi? Bắt đầu ở đây.** Tất cả lệnh dưới đây chạy trong terminal
+tại thư mục gốc repo, nơi có `Final_Project.ipynb`. Trên Windows có thể dùng
+Anaconda Prompt / Miniconda Prompt.
+
+## Tra nhanh: lúc nào dùng lệnh nào?
+
+| Bạn muốn làm gì? | Lệnh |
+| --- | --- |
+| Bắt đầu phiên làm việc | `conda activate min_ds-env` |
+| Đã cài nhưng chưa bật cho repo này | `nbdime config-git --enable` (mỗi máy/repo một lần) |
+| Xem notebook đã sửa gì trước khi commit | `nbdiff-web HEAD Final_Project.ipynb` |
+| Xem phần chưa stage trong terminal | `git diff -- Final_Project.ipynb` |
+| Xem phần đã stage trong terminal | `git diff --cached -- Final_Project.ipynb` |
+| So sánh notebook giữa main trên remote và nhánh đang đứng | `git fetch origin`, rồi `nbdiff-web origin/main HEAD Final_Project.ipynb` |
+| Đang merge và notebook báo conflict | `git mergetool --tool=nbdime -- Final_Project.ipynb` |
+
+**Cài sẵn chưa có nghĩa Git đã dùng nbdime.** Hãy chạy lệnh bật một lần ở trên.
+Sau đó `git diff` và `git merge` tự dùng driver cho notebook; bạn không phải chạy
+một lệnh nbdime riêng trước mọi lần commit. `git commit` và `git push` vẫn như cũ.
+
+## Một lần làm việc thực tế: sửa notebook rồi commit
+
+1. Mở terminal tại repo và chạy `conda activate min_ds-env`. Kiểm tra nhánh đang
+   đứng bằng `git branch --show-current`; làm phần của mình trên nhánh cá nhân.
+2. Sửa các cell thuộc phần mình trong `Final_Project.ipynb`, chạy kiểm tra phần
+   code liên quan và **lưu file** (`Ctrl+S`, hoặc `Cmd+S` trên macOS).
+3. Chạy:
+
+   ```bash
+   nbdiff-web HEAD Final_Project.ipynb
+   ```
+
+   Trình duyệt mở giao diện so sánh **bản ở commit HEAD** với **file đã lưu trên
+   máy**. Đọc cell Markdown/code đã thêm, xóa hoặc sửa; kiểm tra cả output nếu
+   có thay đổi. Ví dụ bạn chỉ sửa câu hỏi 1 mà thấy nhiều cell ở câu hỏi 2, 3
+   cũng đổi thì xem lại đó có phải thay đổi mình muốn commit không.
+   Đây là màn hình xem diff, không phải màn hình giải quyết conflict.
+4. Xem xong, quay lại terminal và nhấn `Ctrl+C` nếu server vẫn đang chạy. Stage
+   notebook, đọc lại phần sắp commit rồi commit/push:
+
+   ```bash
+   git add Final_Project.ipynb
+   git diff --cached -- Final_Project.ipynb
+   git commit -m "analysis: add salary analysis by experience"
+   git push origin HEAD
+   ```
+
+   Thay nội dung commit bằng phần việc thực tế của mình. Nếu terminal mở màn
+   hình phân trang khi xem diff, nhấn `q` để thoát. Nếu phần mình làm còn có
+   file khác, kiểm tra và stage thêm đúng các file đó.
+
+`nbdiff-web HEAD ...` so sánh toàn bộ thay đổi của file trên đĩa với HEAD,
+bao gồm cả phần đã stage và chưa stage. `git diff --cached ...` chỉ hiển thị
+phần đã stage sẽ đi vào commit. Những thay đổi chưa lưu trong trình soạn thảo
+không xuất hiện trong các lệnh này.
+
 ## 1. nbdime là gì?
 
 File `Final_Project.ipynb` được lưu dưới dạng JSON, chứa các cell Markdown,
@@ -117,21 +173,47 @@ vào `main` bằng Git trên máy đã cấu hình, nbdime cũng được dùng 
 
 ## 5. Nếu notebook bị merge conflict
 
-Trong một lần merge đang báo xung đột ở `Final_Project.ipynb`, chạy:
+Ví dụ bạn đã commit sạch phần mình, đang ở `dungle939` và chạy
+`git fetch origin` rồi `git merge origin/main`. Có hai trường hợp:
+
+- **Merge thành công:** không cần mở mergetool. Mở lại notebook, kiểm tra và
+  chạy lại phần liên quan trước khi push.
+- **Git báo conflict ở notebook:** dừng sửa trong tab notebook cũ và làm theo
+  các bước dưới đây. Không cần bắt đầu một lần merge khác.
+
+**Bước 1 — Kiểm tra và mở công cụ giải quyết conflict:**
 
 ```bash
 git status
 git mergetool --tool=nbdime -- Final_Project.ipynb
 ```
 
+`git status` thường liệt kê notebook trong `Unmerged paths` (ví dụ `both modified`).
+Chỉ dùng mergetool khi có conflict; nếu Git báo không có file cần merge thì
+kiểm tra lại trạng thái thay vì cố mở công cụ.
+
+**Bước 2 — Hiểu các bản đang so sánh:**
+
 Giao diện trình duyệt sẽ hiển thị phiên bản gốc chung (**base**), phiên bản trên
 nhánh đang đứng (**local**) và phiên bản được merge vào (**remote**).
 Ví dụ đang ở `dungle939` và chạy `git merge origin/main` thì local là `dungle939`,
 remote là `origin/main`; remote ở đây không nhất thiết là một nhánh tên `remote`.
 
-Đọc từng chỗ xung đột, chọn hoặc kết hợp nội dung phù hợp và lưu kết quả bằng
-chức năng lưu của giao diện. Sau đó kiểm tra `git status`, mở lại notebook từ đĩa,
-kiểm tra các cell đã gộp và chạy lại phần code liên quan trước khi kết thúc merge:
+**Bước 3 — Giải quyết từng chỗ xung đột và lưu:**
+
+Ví dụ bản local đổi cell thành “So sánh lương theo kinh nghiệm”, còn bản remote
+đổi cùng cell thành “So sánh lương theo kinh nghiệm và quốc gia”. Nhóm cần thống
+nhất câu hỏi cuối cùng, rồi chọn hoặc kết hợp nội dung phù hợp trong giao diện.
+Không chọn toàn bộ local/remote chỉ để hết cảnh báo vì có thể bỏ mất phần của bạn khác.
+
+Xử lý hết các chỗ xung đột và dùng chức năng lưu kết quả của giao diện. Nếu có
+câu hỏi xác nhận trong terminal, đọc và trả lời theo kết quả thực tế đã lưu.
+
+**Bước 4 — Kiểm tra kết quả rồi hoàn tất merge:**
+
+Chạy `git status`, mở lại notebook từ đĩa, đọc các cell đã gộp và chạy lại phần
+code liên quan. Đặc biệt kiểm tra tên biến, import và thứ tự chạy vì merge được
+về mặt cấu trúc chưa bảo đảm code hai người tương thích với nhau. Khi đã kiểm tra:
 
 ```bash
 git add Final_Project.ipynb
@@ -139,6 +221,10 @@ git diff --cached -- Final_Project.ipynb
 git commit
 git push origin HEAD
 ```
+
+Sau `git add`, `git status` không được còn liệt kê file chưa giải quyết trong
+`Unmerged paths`. Nếu còn file khác bị conflict, phải xử lý cả các file đó trước
+khi `git commit`. Các lệnh trên chỉ stage notebook, không tự stage file khác.
 
 Nếu chưa muốn tiếp tục và cần quay về trạng thái trước lần merge đang dở,
 dùng `git merge --abort`. Lệnh này chỉ dùng trong lúc merge chưa hoàn tất;
@@ -152,6 +238,9 @@ dùng `git merge --abort`. Lệnh này chỉ dùng trong lúc merge chưa hoàn 
 | Diff vẫn hiện JSON thô | Chạy lại `nbdime config-git --enable` trong repo và kiểm tra `git check-attr` như mục 2. |
 | Hai người sửa cùng cell vẫn bị conflict | Dùng mergetool ở mục 5 để chọn hoặc kết hợp nội dung. nbdime không thể tự quyết định ý nghĩa phân tích. |
 | Đã clone repo nhưng chưa có tích hợp | Mỗi máy cần tự cài và cấu hình; `.git/config` không được chia sẻ qua Git. |
+| Mở diff nhưng không thấy thay đổi | Lưu notebook trước; kiểm tra file có thực sự khác HEAD không. Nếu chỉ xem `git diff` mà đã stage hết thì dùng `git diff --cached`. |
+| Chạy lệnh web và terminal cứ chờ | Server đang phục vụ giao diện trình duyệt. Xem diff xong dùng `Ctrl+C`; với mergetool cần lưu kết quả và hoàn tất quy trình trước. |
+| `git mergetool` báo không có file cần merge | Kiểm tra `git status`; xem thay đổi thông thường bằng `nbdiff-web`, chỉ dùng mergetool khi đang có conflict. |
 
 Muốn tắt tích hợp cục bộ, khi `min_ds-env` đang kích hoạt và đang ở repo, chạy:
 
