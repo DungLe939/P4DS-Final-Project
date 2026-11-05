@@ -126,6 +126,9 @@ jupyter notebook Final_Project.ipynb
 
 ## 🔄 Quy trình làm việc nhóm (Workflow)
 
+Hướng dẫn cài đặt và dùng **nbdime** để xem thay đổi, merge và xử lý xung đột
+notebook: [Dùng nbdime trong đồ án P4DS](documents/guide/nbdime.md).
+
 ### Branching Strategy
 
 ```
