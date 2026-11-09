@@ -1,0 +1,3 @@
+# Compare and merge notebooks by cells using nbdime.
+# Each member must install and configure nbdime; see documents/guide/nbdime.md.
+*.ipynb diff=jupyternotebook merge=jupyternotebook

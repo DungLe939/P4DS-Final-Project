@@ -55,7 +55,7 @@ Với mỗi câu hỏi:
 - **Phân tích (Analyzing):**
   - Nhóm phân tích dữ liệu như thế nào để trả lời câu hỏi?
   - *Text:* Mô tả phương pháp/ý tưởng phân tích tương tự như trên.
-  - *Code:* Hiện thực code phân tích và trực quan hóa tương tự như trên.
+  - *Code:* Hiện thực các bước phân tích tương tự như trên.
 
 ### 2.5. Reflection (Nhìn lại quá trình làm việc)
 - **Mỗi thành viên:** Đã gặp những khó khăn gì?
@@ -84,7 +84,7 @@ Với mỗi câu hỏi:
 - Khối lượng công việc cần cân bằng giữa các thành viên (thể hiện qua lịch sử commit trên GitHub).
 - Các thành viên phải hiểu công việc và phần làm của nhau.
 
-### 4.2. Quy trình làm việc đề xuất
+### 4.2. Quy trình làm việc nhóm
 - Với mỗi bước trong quy trình Data Science:
   1. Ban đầu, một thành viên viết khung sườn (`skeleton`) của notebook và push lên GitHub repo.
   2. Mỗi thành viên thực hiện bước này một cách độc lập trên một nhánh (`branch`) riêng của mình $\rightarrow$ Thể hiện qua commit history trên từng nhánh.
@@ -115,4 +115,4 @@ Với mỗi câu hỏi:
 | **$x - 2$, trước 9:00 AM** | Mỗi nhóm upload dự án lên GitHub và mở một GitHub Issue để thông báo tình trạng hoàn thành, đồng thời mời các nhóm khác vào review chéo. |
 | **$x - 2$, sau 9:00 AM** | Mỗi thành viên của nhóm sẽ tiến hành review dự án của nhóm khác (thông qua GitHub Issue). |
 | **$x - 1$** | Các nhóm hoàn thiện/chỉnh sửa dự án dựa trên review nhận được, upload phiên bản cuối cùng lên GitHub và Moodle. |
-| **$x$** *(Action! - Online)* | **Báo cáo đồ án:**<br>- Mỗi nhóm có ~15 phút trình bày (giảng viên sẽ chỉ định thành viên trình bày phần nào) và ~5 phút Q&A.<br>- Trình bày trực tiếp trên file Jupyter Notebook, không cần làm slide.<br>- Nhóm cần luyện tập trước để đảm bảo thời lượng ~15 phút. Khi thuyết trình, tập trung vào ý tưởng chính, tránh nói quá sâu vào chi tiết dòng code. |
+| **$x$** *(Action! - Online)* | **Báo cáo đồ án:**<br>- Mỗi nhóm có ~15 phút trình bày (giảng viên sẽ chỉ định thành viên trình bày phần nào) và ~5 phút Q&A.<br>- Có thể trình bày trực tiếp trên Jupyter Notebook, không cần chuẩn bị thêm slide.<br>- Nhóm cần luyện tập trước để đảm bảo thời lượng ~15 phút. Khi thuyết trình, tập trung vào ý tưởng chính, tránh nói quá sâu vào chi tiết dòng code. |
