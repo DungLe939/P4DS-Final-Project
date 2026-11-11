@@ -75,7 +75,7 @@ thao tác merge trên website GitHub không chạy cấu hình nbdime của máy
 ## 2. Bật một lần trên máy mỗi thành viên
 
 Nhóm sử dụng môi trường Conda **`min_ds-env`**, có sẵn Python **3.11.5** và
-**nbdime 3.2.1**. Cấu hình môi trường được lưu ở `environment.yml` tại thư mục
+**nbdime 4.0.4**. Cấu hình môi trường được lưu ở `environment.yml` tại thư mục
 gốc repo. Không cần tạo thêm `.venv` hoặc cài/nâng cấp nbdime bằng pip.
 
 Chạy từ thư mục gốc `P4DS-Final-Project`. Nếu đã có `min_ds-env`, chỉ cần:
@@ -91,6 +91,13 @@ Nếu chưa có môi trường, tạo một lần từ cấu hình chung rồi b
 conda env create -f environment.yml
 conda activate min_ds-env
 nbdime config-git --enable
+```
+
+Nếu đã tạo môi trường với nbdime 3.2.1, cập nhật bằng Conda để sửa lỗi
+`login_url` khi mở giao diện web với Jupyter Server mới:
+
+```bash
+conda install -n min_ds-env -c conda-forge nbdime=4.0.4
 ```
 
 Các lệnh giống nhau trên macOS, Linux và Windows. Trên Windows, có thể dùng
@@ -114,7 +121,7 @@ git config --local --get merge.jupyternotebook.driver
 git check-attr diff merge -- Final_Project.ipynb
 ```
 
-Dòng đầu phải in `3.2.1`; hai thuộc tính cuối phải có giá trị `jupyternotebook`.
+Dòng đầu phải in `4.0.4`; hai thuộc tính cuối phải có giá trị `jupyternotebook`.
 
 ## 3. Xem thay đổi trước khi commit
 
