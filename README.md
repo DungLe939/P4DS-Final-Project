@@ -91,7 +91,9 @@ P4DS-Final-Project/
 
 ### Yêu cầu hệ thống
 - Conda (Miniconda hoặc Anaconda)
-- Môi trường chung `min_ds-env` trong `environment.yml` (Python 3.11.5)
+- Môi trường Conda chuẩn của đồ án là **`min_ds-env`**, được khai báo trong
+  `environment.yml` (Python 3.11.5). Dùng môi trường này cho notebook và các
+  lệnh nbdime.
 
 ### Cài đặt
 
@@ -106,6 +108,9 @@ conda env create -f environment.yml
 # Kích hoạt môi trường mỗi lần mở terminal mới
 conda activate min_ds-env
 
+# Đăng ký kernel của môi trường này cho Jupyter (mỗi máy chạy một lần)
+python -m ipykernel install --user --name min_ds-env --display-name "Python (min_ds-env)"
+
 # Bật diff/merge notebook bằng nbdime cho repo này (mỗi máy chạy một lần)
 nbdime config-git --enable
 ```
@@ -116,6 +121,10 @@ nbdime config-git --enable
 conda activate min_ds-env
 jupyter lab Final_Project.ipynb
 ```
+
+Trong Jupyter hoặc VS Code, chọn kernel **Python (min_ds-env)** cho notebook.
+Kiểm tra môi trường đang chạy bằng `import sys; print(sys.executable)` trong
+một cell; đường dẫn Python phải thuộc môi trường `min_ds-env`.
 
 ---
 

@@ -1,4 +1,4 @@
-# Shared course environment supplied by the team (October 2025 specification).
+# Canonical project environment: min_ds-env.
 name: min_ds-env
 channels:
   - conda-forge
@@ -10,6 +10,7 @@ dependencies:
 
   # Jupyter and extensions
   - jupyterlab=4.0.7
+  - ipykernel=6.29.5
   - jupyter_contrib_nbextensions=0.7.0
   - ipywidgets=8.1.1
   - nbdime=4.0.4
