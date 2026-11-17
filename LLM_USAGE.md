@@ -373,6 +373,35 @@
   giữ số liệu và giới hạn diễn giải của các kiểm tra.
 - **Kiểm tra:** Chỉ một cell Markdown thay đổi; code và output giữ nguyên.
 
+## 17/11/2026 — Sửa nhận xét mâu thuẫn và đơn giản hóa lời giải thích
+
+- **Công cụ:** ChatGPT / Codex.
+- **Yêu cầu:** Sửa các nội dung mâu thuẫn sau rà soát, viết ngắn gọn,
+  dễ hiểu cho người không chuyên.
+- **Cách sử dụng:** Sửa 27 cell Markdown: bỏ khẳng định ngoại lệ chắc
+  chắn đúng, giới hạn nhận xét trong mẫu, giải thích ngưỡng tự chọn,
+  cập nhật lời dẫn sau khi bỏ bảng lương theo tiền tệ, nói rõ phạm vi
+  kiểm tra mã thiếu và rút gọn phần tương quan, tổng kết, kế hoạch xử lý.
+  Giải thích n/so_khac, dùng “gợi ý ISCO” thay cho “mã” khi phù hợp.
+- **Kiểm tra:** Toàn bộ cell code, output và metadata giữ nguyên;
+  cấu trúc nbformat hợp lệ, code trùng bản vừa chạy lại từ đầu trong
+  kernel mới không lỗi. Các mục câu hỏi/phân tích đang TODO giữ nguyên.
+
+## 17/11/2026 — Lập task đề xuất sáu câu hỏi theo đề PDF mới
+
+- **Công cụ:** ChatGPT / Codex, pypdf và công cụ render PDF.
+- **Yêu cầu:** Tạo task cho Dũng, Việt Hoàng mỗi người một câu non-ML,
+  một câu ML; Bảo An hai câu non-ML, dựa trên đề PDF.
+- **Cách sử dụng:** Đọc và đối chiếu trực quan trang 2–5 của
+  `CSC17104_2026_Final_Project.pdf`. Tạo ba file task và một README chung
+  trong `documents/opening-question/`, gồm yêu cầu đề, gợi ý chia tiêu chí
+  D1–D6, checklist ML và mẫu để thành viên tự đề xuất câu hỏi.
+- **Giới hạn:** Đây là tài liệu phân công và diễn giải yêu cầu; chưa viết
+  thay sáu câu hỏi, phân tích, kết quả hoặc reflection của các thành viên.
+- **Kiểm tra:** Đúng sáu câu và chủ sở hữu, mỗi người hai câu; phân biệt
+  đề yêu cầu ít nhất một câu ML với kế hoạch hai câu ML của nhóm; liên kết
+  nội bộ hợp lệ, tên và MSSV khớp thông tin nhóm. Không sửa notebook.
+
 Nhật ký này ghi lại các lần hỗ trợ nêu trên, chưa tổng hợp các lần dùng LLM
 trước đó. Các thành viên cần tự rà soát nội dung và bổ sung lịch sử sử dụng
 của mình trước khi nộp.
