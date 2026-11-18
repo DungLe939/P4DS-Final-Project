@@ -1,5 +1,6 @@
 # Ghi nhận sử dụng công cụ LLM
 
+
 ## 16/11/2026 — Đối chiếu và bổ sung phần thu thập dữ liệu
 
 - **Công cụ:** ChatGPT / Codex.
@@ -21,89 +22,6 @@
   [README nguồn lương](https://github.com/foorilla/ai-jobs-net-salaries#readme),
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/),
   [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
-
-## 17/11/2026 — Sắp xếp bố cục khám phá dữ liệu theo đề bài
-
-- **Công cụ:** ChatGPT / Codex.
-- **Yêu cầu:** Tổ chức phần khám phá dữ liệu theo năm khía cạnh trong đề,
-  tách từng nội dung kiểm tra thành heading để người đọc dễ theo dõi.
-- **Cách sử dụng:** Codex tổ chức Mục 2 thành Tổng quan, Cột số,
-  Cột phân loại, Dữ liệu thiếu, Quan hệ giữa các biến và Tổng kết;
-  thêm mục lục nội bộ, đánh số lại heading và cập nhật tham chiếu.
-  Tách kiểm tra dòng trùng/dòng trống, gom thống kê thiếu của toàn bộ
-  cột vào một bảng và thêm bảng chéo xác nhận quy luật thiếu ISCO.
-- **Phạm vi thay đổi:** Bố cục và lời dẫn của Mục 2, cùng code thống kê
-  được tách/gom cho phù hợp; giữ nguyên dữ liệu gốc và các phép phân tích
-  lương, ngoại lệ, tương quan đã có. Phần tổng kết được tách thành các cell
-  theo heading, giữ nội dung hiện có.
-- **Kiểm tra:** Chạy tuần tự toàn bộ 41 cell code có nội dung trong phiên
-  IPython mới bằng `min_ds-env`, không có lỗi; xác nhận thứ tự và số heading,
-  40.540 dòng thiếu ISCO trùng hoàn toàn với nhóm nghề chưa phân loại.
-
-## 17/11/2026 — Dùng tiếng Anh và tên cột trên biểu đồ
-
-- **Công cụ:** ChatGPT / Codex.
-- **Yêu cầu:** Dùng tiếng Anh hoặc tên cột gốc cho tên hiển thị trên đồ thị.
-- **Cách sử dụng:** Codex đổi tiêu đề, tên trục và chú giải trong tám cell
-  vẽ biểu đồ, ưu tiên tên cột như `salary_in_usd`, `work_year`,
-  `remote_ratio` và `work_mode`. Giữ chú thích code bằng tiếng Việt.
-- **Phạm vi thay đổi:** Chuỗi hiển thị và output của các cell biểu đồ,
-  giữ nguyên phép tính và nội dung Markdown.
-- **Kiểm tra:** Chạy lại toàn bộ 40 cell code trong `min_ds-env`, không có
-  lỗi, cập nhật 17 hình trong notebook. Đối chiếu kết quả số và kiểm tra
-  trực quan biểu đồ trung vị theo nhóm cùng ma trận tương quan.
-
-## 17/11/2026 — Chuẩn hóa định dạng code theo PEP 8
-
-- **Công cụ:** ChatGPT / Codex, Black 26.10.0.
-- **Yêu cầu:** Code trong notebook tuân theo phong cách PEP 8.
-- **Cách sử dụng:** Codex định dạng 38 cell code với giới hạn dòng 79
-  ký tự, xuống dòng chú thích dài ở mức 72 ký tự, chuẩn hóa khoảng trắng
-  và dòng trống, gom các lệnh import ở đầu notebook theo nhóm thư viện
-  chuẩn và thư viện bên thứ ba. Giữ comment tiếng Việt và nhãn đồ thị
-  tiếng Anh hoặc tên cột gốc.
-- **Phạm vi thay đổi:** Định dạng code và vị trí import, giữ nguyên phép
-  tính, nội dung Markdown, số thứ tự thực thi và output.
-- **Kiểm tra:** Kiểm tra định dạng Black ổn định khi chạy lại, mọi dòng
-  code không vượt 79 ký tự, tập import không đổi và cây cú pháp của các
-  phép xử lý trước/sau tương đương. Không chạy lại phân tích vì không
-  thay đổi logic hoặc dữ liệu.
-
-## 17/11/2026 — Viết chú thích cụ thể theo từng bước xử lý
-
-- **Công cụ:** ChatGPT / Codex.
-- **Yêu cầu:** Chú thích code cụ thể hơn theo mẫu người dùng cung cấp.
-- **Cách sử dụng:** Codex rà soát cả 40 cell code có nội dung, viết lại
-  thành 160 khối chú thích tiếng Việt gắn với các bước xử lý. Chú thích
-  giải thích điều kiện lọc, mẫu số khi tính tỷ lệ, cách đếm Boolean,
-  tham số quan trọng và vai trò của kết quả trung gian, bao gồm cả
-  các bước tìm và tải tệp trong ZIP.
-- **Phạm vi thay đổi:** Chú thích và khoảng trắng, giữ nguyên logic,
-  tên biến, nhãn biểu đồ, Markdown, số thứ tự thực thi và output.
-- **Kiểm tra:** Đối chiếu cây cú pháp trước/sau của toàn bộ cell code,
-  kiểm tra định dạng Black ổn định với giới hạn dòng 79 ký tự.
-  Không chạy lại phân tích vì các lệnh xử lý không thay đổi.
-
-## 17/11/2026 — Điều chỉnh cách xuống dòng chú thích
-
-- **Công cụ:** ChatGPT / Codex.
-- **Yêu cầu:** Giữ chú thích ngắn trên một dòng, tránh dòng cuối chỉ có vài từ.
-- **Cách sử dụng:** Codex gộp và phân bố lại 141 khối chú thích trong 39 cell,
-  ưu tiên độ dài dễ đọc theo yêu cầu người dùng thay vì ép comment ở 72 ký tự.
-  Phần lệnh Python vẫn giữ định dạng trước đó.
-- **Kiểm tra:** Đối chiếu cây cú pháp để xác nhận logic không đổi,
-  giữ nguyên Markdown, số thứ tự thực thi và output.
-
-## 17/11/2026 — Bổ sung chú thích để thành viên nhóm đọc tiếp
-
-- **Công cụ:** ChatGPT / Codex.
-- **Yêu cầu:** Comment code để các thành viên khác dễ hiểu mục đích và cách xử lý.
-- **Cách sử dụng:** Bổ sung chú thích tiếng Việt về mục tiêu của 40 cell code
-  có nội dung và giải thích thêm các bước như tính tỷ lệ bằng mask Boolean,
-  đối chiếu mã–nhãn, ngưỡng IQR, chuẩn hóa chức danh và tương quan hạng.
-- **Kiểm tra:** Đối chiếu cây cú pháp Python trước/sau của toàn bộ cell code
-  (bỏ dòng magic Jupyter khi phân tích cú pháp); logic không đổi. Giữ nguyên
-  Markdown, metadata, số thứ tự thực thi và output; không chạy lại phân tích.
 
 ## 17/11/2026 — Giải thích phạm vi biểu đồ phân phối lương
 
@@ -128,30 +46,6 @@
   Chưa xác nhận quy tắc kiểm duyệt ở giai đoạn khảo sát trước khi xuất CSV.
 - **Phạm vi thay đổi:** Cập nhật nhận xét tại Mục 2.2.4 và tổng kết 2.6.2;
   giữ nguyên code, output và dữ liệu của dự án.
-
-## 17/11/2026 — Rà soát mã thay thế dữ liệu thiếu theo mẫu
-
-- **Công cụ:** ChatGPT / Codex, pandas.
-- **Yêu cầu:** Bổ sung code tìm các giá trị có thể là mã thay thế, kể cả
-  số lặp dài như 9999999, thay vì chỉ đề cập 999 hoặc -1.
-- **Cách sử dụng:** Thêm cell sàng lọc mã âm thường gặp, số nguyên gồm
-  ít nhất ba chữ số giống nhau (kể cả dấu âm) và một số ký hiệu thiếu
-  dạng chữ. Kết quả ghi tên cột, giá trị, lý do, số bản ghi và chỉ số
-  dòng mẫu; giữ nguyên df, không tự chuyển ứng viên thành NaN.
-- **Kiểm tra:** Dùng dữ liệu giả để kiểm tra 999, 9999999, -9999999,
-  số lặp khác, dạng float, chuỗi thiếu và bỏ qua cờ Boolean; xác nhận
-  DataFrame không đổi. Chạy trên dữ liệu thật tìm được 9 cặp cột–giá trị
-  khớp mẫu; chưa kết luận đây là mã thiếu. Giữ nguyên các cell khác.
-
-## 17/11/2026 — Làm rõ mục đích kiểm tra phân nhóm nghề
-
-- **Công cụ:** ChatGPT / Codex.
-- **Yêu cầu:** Viết lại phần giới thiệu kiểm tra chức danh và nhóm nghề
-  để làm rõ mục đích.
-- **Cách sử dụng:** Giải thích việc đánh giá độ bao phủ, tính nhất quán
-  của `role_family` và biến thể cách ghi `job_title`, phục vụ lựa chọn
-  cột phân tích; ghi rõ chưa sửa nhóm nghề hay gộp chức danh.
-- **Kiểm tra:** Chỉ một cell Markdown thay đổi; code và output giữ nguyên.
 
 ## 17/11/2026 — Lập task đề xuất sáu câu hỏi theo đề PDF mới
 
