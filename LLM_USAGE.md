@@ -78,3 +78,32 @@
 - **Phạm vi tác động:** Không sửa notebook, dữ liệu hoặc đề xuất của An
   trong lượt review. Có tạo bản nháp comment trong hội thoại; chưa đăng
   comment lên GitHub. Thành viên cần tự kiểm chứng trước khi sử dụng.
+
+## 18/11/2026 — Phân tích hạn chế và hướng xử lý cho đề xuất Q1–Q2
+
+- **Công cụ:** ChatGPT / Codex.
+- **Yêu cầu (tóm tắt):** Phân tích các hạn chế của hai câu hỏi đã đề xuất,
+  nêu biện pháp giảm hạn chế nếu khả thi hoặc phạm vi cần chấp nhận.
+- **Cách sử dụng:** Đọc lại `documents/opening-question/task_dung.md`;
+  giải thích giới hạn suy luận về AI, chọn nhóm so sánh, phạm vi mẫu và
+  đánh giá mô hình dự đoán lương. Đề xuất cách kiểm tra độ nhạy, báo sai số
+  theo nhóm và giới hạn diễn giải; chưa áp dụng các đề xuất vào bản task.
+- **Phạm vi thay đổi:** Chỉ bổ sung mục nhật ký này; giữ nguyên tài liệu
+  câu hỏi, notebook, code và dữ liệu trong lượt hỗ trợ.
+- **Giới hạn:** Nhận xét dựa trên kế hoạch hiện có và cỡ mẫu đã kiểm tra
+  ở lượt trước. Lượt này không chạy thêm phân tích CSV, mô hình, bootstrap
+  hoặc kiểm định; chưa xác nhận hiệu quả thực tế của các biện pháp đề xuất.
+
+## 18/11/2026 — Bổ sung hạn chế và hướng xử lý vào tài liệu Q1–Q2
+
+- **Công cụ:** ChatGPT / Codex.
+- **Yêu cầu (tóm tắt):** Ghi phần phân tích hạn chế, ảnh hưởng và biện pháp
+  hoặc giới hạn cần chấp nhận vào `documents/opening-question/task_dung.md`.
+- **Cách sử dụng:** Bổ sung bảng hạn chế cho từng câu; chỉnh kế hoạch D6
+  thành so sánh cùng cặp nghề dưới bộ lọc công ty quy mô M, phân biệt với
+  so sánh bổ sung dùng Data Scientist làm tham chiếu. Làm rõ giới hạn suy
+  luận về AI, phạm vi mẫu và đánh giá mô hình trên dữ liệu năm 2025.
+- **Phạm vi thay đổi:** Chỉnh tài liệu Markdown và bổ sung mục nhật ký
+  này; không sửa notebook, code hoặc dữ liệu đồ án.
+- **Giới hạn:** Các biện pháp vẫn là kế hoạch chưa chạy; lượt này không
+  tính thêm chênh lệch lương, bootstrap hoặc huấn luyện mô hình.
