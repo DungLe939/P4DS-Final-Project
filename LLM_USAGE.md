@@ -93,17 +93,3 @@
 - **Giới hạn:** Nhận xét dựa trên kế hoạch hiện có và cỡ mẫu đã kiểm tra
   ở lượt trước. Lượt này không chạy thêm phân tích CSV, mô hình, bootstrap
   hoặc kiểm định; chưa xác nhận hiệu quả thực tế của các biện pháp đề xuất.
-
-## 18/11/2026 — Bổ sung hạn chế và hướng xử lý vào tài liệu Q1–Q2
-
-- **Công cụ:** ChatGPT / Codex.
-- **Yêu cầu (tóm tắt):** Ghi phần phân tích hạn chế, ảnh hưởng và biện pháp
-  hoặc giới hạn cần chấp nhận vào `documents/opening-question/task_dung.md`.
-- **Cách sử dụng:** Bổ sung bảng hạn chế cho từng câu; chỉnh kế hoạch D6
-  thành so sánh cùng cặp nghề dưới bộ lọc công ty quy mô M, phân biệt với
-  so sánh bổ sung dùng Data Scientist làm tham chiếu. Làm rõ giới hạn suy
-  luận về AI, phạm vi mẫu và đánh giá mô hình trên dữ liệu năm 2025.
-- **Phạm vi thay đổi:** Chỉnh tài liệu Markdown và bổ sung mục nhật ký
-  này; không sửa notebook, code hoặc dữ liệu đồ án.
-- **Giới hạn:** Các biện pháp vẫn là kế hoạch chưa chạy; lượt này không
-  tính thêm chênh lệch lương, bootstrap hoặc huấn luyện mô hình.
