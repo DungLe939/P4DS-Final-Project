@@ -38,3 +38,124 @@
 - **Giới hạn:** Số liệu cỡ mẫu và tỷ lệ chức danh mới lấy từ kiểm tra ở
   lượt review trước. Lượt này không chạy lại CSV, tính kết quả Q1 hoặc
   huấn luyện mô hình; các góp ý chưa được thử nghiệm.
+
+## 18/11/2026 — Giải thích vai trò tập kiểm tra năm 2025 trong Q2
+
+- **Công cụ:** ChatGPT / Codex.
+- **Yêu cầu (tóm tắt):** Giải thích vì sao cần dự đoán lương năm 2025
+  khi bộ dữ liệu đã có thông tin của năm này.
+- **Cách sử dụng:** Giải thích việc giữ riêng dữ liệu kiểm tra, chỉ cho
+  mô hình dùng đặc điểm công việc để dự đoán rồi đối chiếu với lương thật.
+  Phân biệt đánh giá trên năm lịch sử giữ lại với dự báo năm chưa có dữ liệu.
+- **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa câu hỏi,
+  notebook, code hoặc dữ liệu, chưa huấn luyện hay đánh giá mô hình.
+
+## 21/11/2026 — Giải thích phương pháp chia tập và dự đoán năm 2026+ trong Q2
+
+- **Công cụ:** Google Antigravity.
+- **Yêu cầu (tóm tắt):** Hỏi nhận xét về ý tưởng đổi Q2 sang dự đoán lương
+  năm 2026 trở đi bằng tập train 2021–2025, và làm rõ liệu có thể dự đoán
+  tương lai khi tập kiểm tra chưa có dữ liệu năm 2026 hay không.
+- **Cách sử dụng:** Phân biệt giữa khả năng xuất dự đoán cho năm 2026
+  (làm được bằng mô hình học từ quá khứ) với khả năng đánh giá sai số
+  (cần nhãn thật nên phải kiểm chứng qua tập giữ lại theo thời gian là
+  năm 2025); giải thích bước huấn luyện lại (refit) cho dự báo minh họa,
+  rủi ro lệch phân phối khi dự đoán nhiều năm sau, hạn chế ngoại suy theo
+  năm của mô hình cây (Random Forest) và lưu ý khi cân nhắc loại năm 2020.
+- **Phạm vi tác động:** Chỉ cập nhật mục nhật ký này; không sửa đề xuất câu
+  hỏi, notebook, code hoặc dữ liệu, chưa huấn luyện hay đánh giá mô hình.
+- **Giới hạn:** Trao đổi mang tính phương pháp luận dựa trên cấu trúc đề bài
+  và cỡ mẫu đã ghi nhận trong `task_dung.md`; chưa chạy thực nghiệm so sánh
+  giữa mốc bắt đầu 2020 và 2021.
+
+## 21/11/2026 — Giải thích chia tập 70/20/10 (ngẫu nhiên và theo từng năm) so với chia theo thời gian trong Q2
+
+- **Công cụ:** Google Antigravity.
+- **Yêu cầu (tóm tắt):** Hỏi về cách chia 70/20/10 (kể cả phương án chia
+  đều 70/20/10 trong từng năm rồi gộp lại) để đánh giá mô hình và suy ra
+  khả năng dự đoán năm 2026 trong Q2.
+- **Cách sử dụng:** Giải thích rằng 70/20/10 vẫn cắt từ dữ liệu lịch sử đã
+  có nhãn (không tạo nhãn thật cho 2026); phân tích lý do cả chia ngẫu nhiên
+  lẫn chia 70/20/10 trong từng năm đều gây rò rỉ thông tin (nhìn trước mặt
+  bằng lương cùng năm, che khuất tỷ lệ chức danh chưa gặp và dùng dữ liệu
+  năm 2025 để đoán các năm trước), làm điểm test lạc quan giả tạo so với
+  tình huống dự đoán năm mới chưa có dữ liệu; đối chiếu với yêu cầu
+  time-based split của đề bài.
+- **Phạm vi tác động:** Chỉ cập nhật mục nhật ký này; không sửa đề xuất câu
+  hỏi, notebook, code hoặc dữ liệu, chưa huấn luyện hay đánh giá mô hình.
+
+## 21/11/2026 — Giải thích ý nghĩa Q2 khi cột năm ít tương quan với lương
+
+- **Công cụ:** Google Antigravity.
+- **Yêu cầu (tóm tắt):** Hỏi ý nghĩa của câu hỏi Q2 nếu cột `work_year`
+  gần như không tương quan với mức lương.
+- **Cách sử dụng:** Giải thích sự khác biệt giữa biến đầu vào dự đoán
+  (4 đặc điểm công việc: chức danh, cấp kinh nghiệm, hình thức làm việc,
+  quy mô công ty) với biến chia thời gian (`work_year` dùng để kiểm chứng
+  mức độ tổng quát sang năm kế tiếp, không làm đặc trưng ngoại suy xu hướng);
+  làm rõ giá trị thực tế của Q2 trong cả hai kịch bản mô hình cải thiện
+  rõ rệt hoặc còn sai số lớn ở một số nhóm.
+- **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa đề xuất câu
+  hỏi, notebook, code hoặc dữ liệu, chưa huấn luyện hay đánh giá mô hình.
+
+## 21/11/2026 — Giải thích lựa chọn ba họ mô hình hồi quy cho Q2
+
+- **Công cụ:** Google Antigravity.
+- **Yêu cầu (tóm tắt):** Hỏi nếu so sánh 3 mô hình cho Q2 thì nên chọn những
+  mô hình nào và lý do.
+- **Cách sử dụng:** Giải thích ưu và nhược điểm của 3 họ mô hình có sẵn
+  trong `scikit-learn 1.3.1` trên dữ liệu phân loại có nhiều chức danh và
+  lương lệch phải: `Ridge` (tuyến tính có điều chuẩn L2),
+  `RandomForestRegressor` (bagging cây học tương tác) và
+  `HistGradientBoostingRegressor(loss="absolute_error")` (boosting tối ưu
+  trực tiếp MAE), kèm lưu ý kỹ thuật về đầu vào dense, giới hạn 255 nhãn
+  của `max_bins`, `early_stopping=False` và phương án thay thế `HuberRegressor`.
+- **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa notebook,
+  đề xuất câu hỏi, code hoặc dữ liệu, chưa huấn luyện hay đánh giá mô hình.
+
+## 22/11/2026 — Giải thích các thư viện và cấu hình trong Cell thiết lập Q2
+
+- **Công cụ:** Google Antigravity.
+- **Yêu cầu (tóm tắt):** Giải thích chức năng của từng thư viện, hàm import
+  và phần cấu hình trong Cell thiết lập của câu hỏi Q2 (`03_ml_question.ipynb`).
+- **Cách sử dụng:** Giải thích vai trò và ngữ cảnh dùng trong Q2 của các
+  nhóm thư viện chuẩn Python (`functools.partial`, `pathlib.Path`, `sys`),
+  xử lý dữ liệu (`numpy`, `pandas`), trực quan hóa (`matplotlib`, `pyplot`,
+  `LogNorm`, `FuncFormatter`), học máy `scikit-learn` (`SimpleImputer`,
+  `OneHotEncoder`, `ColumnTransformer`, `Pipeline`, `DummyRegressor`,
+  `Ridge`, `RandomForestRegressor`, `mean_absolute_error`,
+  `mean_squared_error`, `median_absolute_error`, `permutation_importance`)
+  và các dòng thiết lập (`RANDOM_STATE`, `pd.set_option`, `plt.rcParams`,
+  `%matplotlib inline`).
+- **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa notebook,
+  code hoặc dữ liệu.
+
+## 23/11/2026 — Giải thích lý do chọn Ridge và RandomForestRegressor trong Q2
+
+- **Công cụ:** Google Antigravity.
+- **Yêu cầu (tóm tắt):** Hỏi lý do chọn hai mô hình `Ridge` và
+  `RandomForestRegressor` cho câu hỏi Q2.
+- **Cách sử dụng:** Đính chính tên lớp `RandomForestRegressor`; giải thích
+  mục đích ghép cặp một mô hình tuyến tính có điều chuẩn (`Ridge`) với một
+  mô hình cây tổ hợp phi tuyến (`RandomForestRegressor`), lý do chọn từng
+  mô hình so với phiên bản đơn giản hơn (`LinearRegression` thường và một
+  cây quyết định đơn lẻ) trên dữ liệu phân loại có nhiều `job_title` sau
+  one-hot, và giải thích trực giác vì sao trong kết quả Q2 `Ridge` đạt
+  MAE thấp hơn `RandomForestRegressor` một chút.
+- **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa notebook,
+  code hoặc dữ liệu.
+
+## 24/11/2026 — Giải thích các vấn đề và rủi ro thường gặp khi triển khai Q2
+
+- **Công cụ:** Google Antigravity.
+- **Yêu cầu (tóm tắt):** Xác nhận câu hỏi Q2 và hỏi những vấn đề có thể
+  gặp phải khi thực hiện câu hỏi ML này.
+- **Cách sử dụng:** Hệ thống hóa các vấn đề kỹ thuật cần tránh khi xây
+  dựng mô hình hồi quy theo thời gian (rò rỉ dữ liệu ở chọn cột, chia tập
+  và fit tiền xử lý; tỷ lệ chức danh chưa gặp thay đổi mạnh giữa các năm;
+  lệch cỡ mẫu theo năm/nhóm; phân phối lương lệch phải và sự khác nhau giữa
+  hàm mất mát L2 khi huấn luyện với thước đo MAE) cùng các giới hạn vốn có
+  của dữ liệu (thiếu biến giải thích quan trọng, hiện tượng dự đoán co về
+  giữa ở hai đầu khoảng lương, thiếu định danh và việc đã xem EDA 2025).
+- **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa notebook,
+  code hoặc dữ liệu.
