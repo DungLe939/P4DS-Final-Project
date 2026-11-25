@@ -39,3 +39,6 @@ dataset.zip
 
 # Local symlinked agent skills
 .agents/skills/
+
+# Tài liệu giải thích Q3 và Q4
+/documents/opening-question/giai_thich_notebook_q3_q4.typ
