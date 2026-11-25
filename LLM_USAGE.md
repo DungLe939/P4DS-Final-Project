@@ -1,28 +1,6 @@
 # Ghi nhận sử dụng công cụ LLM
 
 
-## 16/11/2026 — Đối chiếu và bổ sung phần thu thập dữ liệu
-
-- **Công cụ:** ChatGPT / Codex.
-- **Yêu cầu:** Kiểm tra Mục 1 của `Final_Project.ipynb` theo năm tiêu chí
-  Data collection của đề CSC17104 năm 2026, rồi bổ sung các nội dung còn thiếu.
-- **Cách sử dụng:** Codex đối chiếu metadata công khai của Kaggle, README
-  nguồn lương gốc và trang giấy phép Creative Commons; trực tiếp chỉnh sửa
-  phần Markdown về nguồn dữ liệu, ngày phát hành, cách thu thập, hạn chế,
-  giấy phép và động lực lựa chọn. Phần động lực được diễn đạt lại từ mục tiêu
-  đã có trong notebook, kèm đối tượng có thể tham khảo kết quả.
-- **Điểm đã xác minh:** Phiên bản 1 của Kaggle có ghi chú `Initial release`
-  và thời điểm tạo `2026-08-17T07:39:50.023Z`; nguồn gốc mô tả khảo sát
-  ẩn danh, tự báo cáo. Phân biệt giai đoạn khảo sát 2021–2025 theo README
-  với các năm lương 2020–2025 trong CSV và mô tả trên Kaggle.
-- **Phạm vi thay đổi:** Chỉ nội dung Markdown của Mục 1; không thay đổi
-  dữ liệu, code, output hoặc kết luận phân tích trong lần bổ sung này.
-- **Nguồn đối chiếu:**
-  [Kaggle metadata](https://www.kaggle.com/api/v1/datasets/view/debayank2024/ai-impact-on-jobs-and-salaries-2020-2026),
-  [README nguồn lương](https://github.com/foorilla/ai-jobs-net-salaries#readme),
-  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/),
-  [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
-
 ## 17/11/2026 — Giải thích phạm vi biểu đồ phân phối lương
 
 - **Công cụ:** ChatGPT / Codex.
@@ -30,54 +8,6 @@
 - **Cách sử dụng:** Bổ sung ghi chú sau hai biểu đồ lương USD, phân biệt
   `salary_in_usd` với `salary` theo tiền tệ và dẫn sang phân tích theo quốc gia.
 - **Kiểm tra:** Chỉ thay đổi một cell Markdown; code và output giữ nguyên.
-
-## 17/11/2026 — Đối chiếu nguồn để xác minh ngưỡng lương
-
-- **Công cụ:** ChatGPT / Codex, Kaggle API và CSV GitHub công khai.
-- **Yêu cầu:** Kiểm tra tác giả có lọc/cắt lương tại 15.000 và 800.000 USD không.
-- **Nguồn:** [Notebook quy trình Kaggle](https://www.kaggle.com/code/debayank2024/ai-impact-on-jobs-salaries-open-data-pipeline),
-  [CSV gốc](https://github.com/foorilla/ai-jobs-net-salaries/blob/main/salaries.csv) và README của kho nguồn.
-- **Cách sử dụng:** Đọc notebook tác giả phiên bản 2; đối chiếu CSV dự án
-  với CSV Kaggle hiện tại và đa tập bản ghi trên 11 cột nguồn sau bỏ trùng.
-- **Kết quả:** CSV GitHub có 151.445 dòng, sau bỏ trùng/thiếu lương còn
-  71.913 dòng, khớp toàn bộ 11 cột nguồn với dữ liệu dự án; CSV Kaggle hiện
-  tại cũng khớp CSV dự án. Hai mốc min/max cùng số lượng 4/3 có sẵn trong
-  CSV GitHub. Không có bước lọc/clip theo hai ngưỡng trong notebook Kaggle.
-  Chưa xác nhận quy tắc kiểm duyệt ở giai đoạn khảo sát trước khi xuất CSV.
-- **Phạm vi thay đổi:** Cập nhật nhận xét tại Mục 2.2.4 và tổng kết 2.6.2;
-  giữ nguyên code, output và dữ liệu của dự án.
-
-## 17/11/2026 — Lập task đề xuất sáu câu hỏi theo đề PDF mới
-
-- **Công cụ:** ChatGPT / Codex, pypdf và công cụ render PDF.
-- **Yêu cầu:** Tạo task cho Dũng, Việt Hoàng mỗi người một câu non-ML,
-  một câu ML; Bảo An hai câu non-ML, dựa trên đề PDF.
-- **Cách sử dụng:** Đọc và đối chiếu trực quan trang 2–5 của
-  `CSC17104_2026_Final_Project.pdf`. Tạo ba file task và một README chung
-  trong `documents/opening-question/`, gồm yêu cầu đề, gợi ý chia tiêu chí
-  D1–D6, checklist ML và mẫu để thành viên tự đề xuất câu hỏi.
-- **Giới hạn:** Đây là tài liệu phân công và diễn giải yêu cầu; chưa viết
-  thay sáu câu hỏi, phân tích, kết quả hoặc reflection của các thành viên.
-- **Kiểm tra:** Đúng sáu câu và chủ sở hữu, mỗi người hai câu; phân biệt
-  đề yêu cầu ít nhất một câu ML với kế hoạch hai câu ML của nhóm; liên kết
-  nội bộ hợp lệ, tên và MSSV khớp thông tin nhóm. Không sửa notebook.
-
-## 18/11/2026 — Giải thích, đối chiếu và review đề xuất Q5–Q6
-
-- **Công cụ:** ChatGPT / Codex.
-- **Yêu cầu (tóm tắt):** Review hai đề xuất của Bảo An trên nhánh
-  `An/q5-q6`, giải thích giá trị phân tích và các điểm cần lưu ý;
-  soạn nháp comment PR để người dùng đọc trước.
-- **Cách sử dụng:** Đọc đề xuất có sẵn, đối chiếu với hướng dẫn chung và
-  dữ liệu CSV. Giải thích giới hạn của so sánh lương theo nhóm, phạm vi
-  quốc gia/năm sau lọc và sự khác nhau giữa tỷ trọng bản ghi lương với
-  cơ hội tuyển dụng; góp ý cách diễn đạt phép kiểm tra khi bỏ năm 2023.
-- **Kiểm tra thực tế:** AI viết và chạy script riêng qua terminal để
-  kiểm tra trung vị lương, số bản ghi theo năm, cỡ mẫu các nhóm Remote/
-  On-site và các chức danh. Script không được đưa vào code nộp của đồ án.
-- **Phạm vi tác động:** Không sửa notebook, dữ liệu hoặc đề xuất của An
-  trong lượt review. Có tạo bản nháp comment trong hội thoại; chưa đăng
-  comment lên GitHub. Thành viên cần tự kiểm chứng trước khi sử dụng.
 
 ## 18/11/2026 — Phân tích hạn chế và hướng xử lý cho đề xuất Q1–Q2
 
@@ -93,3 +23,139 @@
 - **Giới hạn:** Nhận xét dựa trên kế hoạch hiện có và cỡ mẫu đã kiểm tra
   ở lượt trước. Lượt này không chạy thêm phân tích CSV, mô hình, bootstrap
   hoặc kiểm định; chưa xác nhận hiệu quả thực tế của các biện pháp đề xuất.
+
+## 18/11/2026 — Phân tích ý nghĩa và cách diễn giải Q1–Q2
+
+- **Công cụ:** ChatGPT / Codex.
+- **Yêu cầu (tóm tắt):** Phân tích và nhận xét kỹ hơn đề xuất của Dũng
+  sau lượt review PR.
+- **Cách sử dụng:** Đọc lại bản task; nhận xét giá trị câu hỏi, phạm vi
+  so sánh và tính hữu ích của dự đoán. Dùng ví dụ giả định để giải thích
+  chênh lệch tương đối tăng chưa đồng nghĩa lương nghề AI tăng; phân tích
+  giới hạn của bộ lọc M và khác biệt chức danh mới giữa các lượt đánh giá.
+- **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa đề xuất,
+  notebook, code hoặc dữ liệu, không đăng nhận xét lên PR.
+- **Giới hạn:** Số liệu cỡ mẫu và tỷ lệ chức danh mới lấy từ kiểm tra ở
+  lượt review trước. Lượt này không chạy lại CSV, tính kết quả Q1 hoặc
+  huấn luyện mô hình; các góp ý chưa được thử nghiệm.
+
+## 18/11/2026 — Giải thích vai trò tập kiểm tra năm 2025 trong Q2
+
+- **Công cụ:** ChatGPT / Codex.
+- **Yêu cầu (tóm tắt):** Giải thích vì sao cần dự đoán lương năm 2025
+  khi bộ dữ liệu đã có thông tin của năm này.
+- **Cách sử dụng:** Giải thích việc giữ riêng dữ liệu kiểm tra, chỉ cho
+  mô hình dùng đặc điểm công việc để dự đoán rồi đối chiếu với lương thật.
+  Phân biệt đánh giá trên năm lịch sử giữ lại với dự báo năm chưa có dữ liệu.
+- **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa câu hỏi,
+  notebook, code hoặc dữ liệu, chưa huấn luyện hay đánh giá mô hình.
+
+## 21/11/2026 — Giải thích phương pháp chia tập và dự đoán năm 2026+ trong Q2
+
+- **Công cụ:** Google Antigravity.
+- **Yêu cầu (tóm tắt):** Hỏi nhận xét về ý tưởng đổi Q2 sang dự đoán lương
+  năm 2026 trở đi bằng tập train 2021–2025, và làm rõ liệu có thể dự đoán
+  tương lai khi tập kiểm tra chưa có dữ liệu năm 2026 hay không.
+- **Cách sử dụng:** Phân biệt giữa khả năng xuất dự đoán cho năm 2026
+  (làm được bằng mô hình học từ quá khứ) với khả năng đánh giá sai số
+  (cần nhãn thật nên phải kiểm chứng qua tập giữ lại theo thời gian là
+  năm 2025); giải thích bước huấn luyện lại (refit) cho dự báo minh họa,
+  rủi ro lệch phân phối khi dự đoán nhiều năm sau, hạn chế ngoại suy theo
+  năm của mô hình cây (Random Forest) và lưu ý khi cân nhắc loại năm 2020.
+- **Phạm vi tác động:** Chỉ cập nhật mục nhật ký này; không sửa đề xuất câu
+  hỏi, notebook, code hoặc dữ liệu, chưa huấn luyện hay đánh giá mô hình.
+- **Giới hạn:** Trao đổi mang tính phương pháp luận dựa trên cấu trúc đề bài
+  và cỡ mẫu đã ghi nhận trong `task_dung.md`; chưa chạy thực nghiệm so sánh
+  giữa mốc bắt đầu 2020 và 2021.
+
+## 21/11/2026 — Giải thích chia tập 70/20/10 (ngẫu nhiên và theo từng năm) so với chia theo thời gian trong Q2
+
+- **Công cụ:** Google Antigravity.
+- **Yêu cầu (tóm tắt):** Hỏi về cách chia 70/20/10 (kể cả phương án chia
+  đều 70/20/10 trong từng năm rồi gộp lại) để đánh giá mô hình và suy ra
+  khả năng dự đoán năm 2026 trong Q2.
+- **Cách sử dụng:** Giải thích rằng 70/20/10 vẫn cắt từ dữ liệu lịch sử đã
+  có nhãn (không tạo nhãn thật cho 2026); phân tích lý do cả chia ngẫu nhiên
+  lẫn chia 70/20/10 trong từng năm đều gây rò rỉ thông tin (nhìn trước mặt
+  bằng lương cùng năm, che khuất tỷ lệ chức danh chưa gặp và dùng dữ liệu
+  năm 2025 để đoán các năm trước), làm điểm test lạc quan giả tạo so với
+  tình huống dự đoán năm mới chưa có dữ liệu; đối chiếu với yêu cầu
+  time-based split của đề bài.
+- **Phạm vi tác động:** Chỉ cập nhật mục nhật ký này; không sửa đề xuất câu
+  hỏi, notebook, code hoặc dữ liệu, chưa huấn luyện hay đánh giá mô hình.
+
+## 21/11/2026 — Giải thích ý nghĩa Q2 khi cột năm ít tương quan với lương
+
+- **Công cụ:** Google Antigravity.
+- **Yêu cầu (tóm tắt):** Hỏi ý nghĩa của câu hỏi Q2 nếu cột `work_year`
+  gần như không tương quan với mức lương.
+- **Cách sử dụng:** Giải thích sự khác biệt giữa biến đầu vào dự đoán
+  (4 đặc điểm công việc: chức danh, cấp kinh nghiệm, hình thức làm việc,
+  quy mô công ty) với biến chia thời gian (`work_year` dùng để kiểm chứng
+  mức độ tổng quát sang năm kế tiếp, không làm đặc trưng ngoại suy xu hướng);
+  làm rõ giá trị thực tế của Q2 trong cả hai kịch bản mô hình cải thiện
+  rõ rệt hoặc còn sai số lớn ở một số nhóm.
+- **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa đề xuất câu
+  hỏi, notebook, code hoặc dữ liệu, chưa huấn luyện hay đánh giá mô hình.
+
+## 21/11/2026 — Giải thích lựa chọn ba họ mô hình hồi quy cho Q2
+
+- **Công cụ:** Google Antigravity.
+- **Yêu cầu (tóm tắt):** Hỏi nếu so sánh 3 mô hình cho Q2 thì nên chọn những
+  mô hình nào và lý do.
+- **Cách sử dụng:** Giải thích ưu và nhược điểm của 3 họ mô hình có sẵn
+  trong `scikit-learn 1.3.1` trên dữ liệu phân loại có nhiều chức danh và
+  lương lệch phải: `Ridge` (tuyến tính có điều chuẩn L2),
+  `RandomForestRegressor` (bagging cây học tương tác) và
+  `HistGradientBoostingRegressor(loss="absolute_error")` (boosting tối ưu
+  trực tiếp MAE), kèm lưu ý kỹ thuật về đầu vào dense, giới hạn 255 nhãn
+  của `max_bins`, `early_stopping=False` và phương án thay thế `HuberRegressor`.
+- **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa notebook,
+  đề xuất câu hỏi, code hoặc dữ liệu, chưa huấn luyện hay đánh giá mô hình.
+
+## 22/11/2026 — Giải thích các thư viện và cấu hình trong Cell thiết lập Q2
+
+- **Công cụ:** Google Antigravity.
+- **Yêu cầu (tóm tắt):** Giải thích chức năng của từng thư viện, hàm import
+  và phần cấu hình trong Cell thiết lập của câu hỏi Q2 (`03_ml_question.ipynb`).
+- **Cách sử dụng:** Giải thích vai trò và ngữ cảnh dùng trong Q2 của các
+  nhóm thư viện chuẩn Python (`functools.partial`, `pathlib.Path`, `sys`),
+  xử lý dữ liệu (`numpy`, `pandas`), trực quan hóa (`matplotlib`, `pyplot`,
+  `LogNorm`, `FuncFormatter`), học máy `scikit-learn` (`SimpleImputer`,
+  `OneHotEncoder`, `ColumnTransformer`, `Pipeline`, `DummyRegressor`,
+  `Ridge`, `RandomForestRegressor`, `mean_absolute_error`,
+  `mean_squared_error`, `median_absolute_error`, `permutation_importance`)
+  và các dòng thiết lập (`RANDOM_STATE`, `pd.set_option`, `plt.rcParams`,
+  `%matplotlib inline`).
+- **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa notebook,
+  code hoặc dữ liệu.
+
+## 23/11/2026 — Giải thích lý do chọn Ridge và RandomForestRegressor trong Q2
+
+- **Công cụ:** Google Antigravity.
+- **Yêu cầu (tóm tắt):** Hỏi lý do chọn hai mô hình `Ridge` và
+  `RandomForestRegressor` cho câu hỏi Q2.
+- **Cách sử dụng:** Đính chính tên lớp `RandomForestRegressor`; giải thích
+  mục đích ghép cặp một mô hình tuyến tính có điều chuẩn (`Ridge`) với một
+  mô hình cây tổ hợp phi tuyến (`RandomForestRegressor`), lý do chọn từng
+  mô hình so với phiên bản đơn giản hơn (`LinearRegression` thường và một
+  cây quyết định đơn lẻ) trên dữ liệu phân loại có nhiều `job_title` sau
+  one-hot, và giải thích trực giác vì sao trong kết quả Q2 `Ridge` đạt
+  MAE thấp hơn `RandomForestRegressor` một chút.
+- **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa notebook,
+  code hoặc dữ liệu.
+
+## 24/11/2026 — Giải thích các vấn đề và rủi ro thường gặp khi triển khai Q2
+
+- **Công cụ:** Google Antigravity.
+- **Yêu cầu (tóm tắt):** Xác nhận câu hỏi Q2 và hỏi những vấn đề có thể
+  gặp phải khi thực hiện câu hỏi ML này.
+- **Cách sử dụng:** Hệ thống hóa các vấn đề kỹ thuật cần tránh khi xây
+  dựng mô hình hồi quy theo thời gian (rò rỉ dữ liệu ở chọn cột, chia tập
+  và fit tiền xử lý; tỷ lệ chức danh chưa gặp thay đổi mạnh giữa các năm;
+  lệch cỡ mẫu theo năm/nhóm; phân phối lương lệch phải và sự khác nhau giữa
+  hàm mất mát L2 khi huấn luyện với thước đo MAE) cùng các giới hạn vốn có
+  của dữ liệu (thiếu biến giải thích quan trọng, hiện tượng dự đoán co về
+  giữa ở hai đầu khoảng lương, thiếu định danh và việc đã xem EDA 2025).
+- **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa notebook,
+  code hoặc dữ liệu.
