@@ -40,7 +40,7 @@ Mục tiêu đợt này là chốt hai câu hỏi và cách làm dự kiến. C�
 
 ### Điền đề xuất
 
-- **Câu hỏi cụ thể, khác Q5 ở điểm nào:** Tỷ trọng bản ghi Entry-level trong từng chức danh Data Analyst, Data Engineer, Data Scientist và Machine Learning Engineer thay đổi bao nhiêu điểm phần trăm từ giai đoạn 2020–2023 sang 2024–2025? Chiều và độ lớn của thay đổi có nhất quán khi loại năm 2023 khỏi giai đoạn đầu không? Q6 xem cơ cấu cấp độ kinh nghiệm theo thời gian. Q5 xem chênh lệch lương theo hình thức làm việc.
+- **Câu hỏi cụ thể, khác Q5 ở điểm nào:** Tỷ trọng bản ghi Entry-level trong từng chức danh công việc có trong bộ dữ liệu thay đổi bao nhiêu điểm phần trăm từ giai đoạn 2020–2023 sang 2024–2025? Chiều và độ lớn của thay đổi có nhất quán khi loại năm 2023 khỏi giai đoạn đầu không?
 - **Ai quan tâm, kết quả giúp quyết định gì:** Sinh viên và người mới vào nghề có thể dùng kết quả để chọn chức danh nào nên tìm hiểu thêm khi định hướng công việc đầu tiên.
 - **Quan sát từ EDA dẫn đến câu hỏi:** Giai đoạn 2020–2022 có 1.403 bản ghi, riêng năm 2023 có 4.538 bản ghi và giai đoạn 2024–2025 có 65.972 bản ghi. Vì riêng năm 2023 có nhiều bản ghi hơn cả ba năm trước cộng lại, nhóm sẽ tính lại tỷ trọng khi loại năm 2023 khỏi giai đoạn đầu để xem kết quả nhạy với cách chia kỳ đến mức nào.
 - **Cột sử dụng, giai đoạn và nhóm cần lọc:** Dùng `work_year`, `job_title` và `experience_level`. Giữ bốn chức danh đã nêu trong giai đoạn 2020–2025. Dùng mã `EN` để nhận diện bản ghi Entry-level.
