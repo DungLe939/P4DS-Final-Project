@@ -36,3 +36,6 @@ dataset.zip
 
 # === Hướng dẫn AI chia sẻ riêng trong nhóm ===
 /AGENTS.md
+
+# Local symlinked agent skills
+.agents/skills/
