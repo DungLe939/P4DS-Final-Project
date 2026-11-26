@@ -22,7 +22,7 @@ Mục tiêu đợt này là chốt hai câu hỏi và cách làm dự kiến, ch
 
 ### Đề xuất Q1: Chênh lệch lương của các chức danh chuyên về AI
 
-**Câu hỏi cụ thể:** Trong mẫu công việc toàn thời gian có người lao động cư trú tại Mỹ và công ty đặt tại Mỹ, chênh lệch lương trung vị giữa Machine Learning Engineer và Data Engineer thay đổi thế nào từ 2023 đến 2025 khi so sánh trong cùng cấp kinh nghiệm và hình thức làm việc? Với dữ liệu đủ mẫu ở 2024–2025, AI Engineer có biểu hiện tương tự không? Chiều và mức thay đổi có nhạy với việc chỉ xét công ty quy mô M không? So sánh bổ sung với Data Scientist cho biết thêm điều gì về vai trò của chức danh tham chiếu?
+**Câu hỏi cụ thể:** Tại Mỹ (việc toàn thời gian, 2023–2025), khi so trong cùng cấp kinh nghiệm và hình thức làm việc, lương trung vị của từng chức danh chuyên AI (`Machine Learning Engineer`, `AI Engineer`) chênh bao nhiêu so với `Data Engineer` và khoảng cách đó thay đổi thế nào theo năm? Kiểm tra độ nhạy (`D6`): chiều và mức thay đổi có giữ nguyên khi chỉ xét công ty quy mô `M` (hoặc loại bỏ các bản ghi có `salary_outlier_flag = True`) không? So sánh bổ sung: khi đổi mốc tham chiếu sang `Data Scientist`, bức tranh chênh lệch thay đổi ra sao?
 
 **Ai quan tâm, kết quả giúp quyết định gì:** Người đang cân nhắc hướng nghề AI/ML và người tham khảo ngân sách tuyển dụng có thể xem các chức danh chuyên AI có chênh lệch lương như thế nào so với những chức danh dữ liệu được chọn. Kết quả giúp đặt kỳ vọng lương trong các nhóm quan sát được, chưa đánh giá lợi ích tài chính của việc một cá nhân học thêm AI hoặc chuyển nghề.
 
