@@ -9,8 +9,8 @@
 - [x] Đọc EDA trong [notebook khám phá dữ liệu](../../notebooks/01_collection_exploration.ipynb), ghi lại quan sát dẫn đến mỗi câu hỏi.
 - [x] Lên các phương án Q3, Q4, nêu người dùng kết quả và phép kiểm tra khả thi.
 - [x] Kiểm tra sơ bộ cỡ mẫu sau lọc và sự hiện diện của hai lớp theo năm.
-- [ ] Trao đổi với Dũng để hai câu ML trả lời hai vấn đề khác nhau, không chỉ đổi thuật toán.
-- [ ] Họp nhóm chốt hai câu hỏi.
+- [x] Trao đổi với Dũng để hai câu ML trả lời hai vấn đề khác nhau, không chỉ đổi thuật toán.
+- [x] Họp nhóm chốt hai câu hỏi.
 
 ## Q3 — Chênh lệch lương giữa Senior và Mid theo chức danh
 
@@ -36,9 +36,9 @@ Với bản ghi khảo sát thiếu `work_mode` nhưng đã có sáu đầu vào
 
 ## Đủ điều kiện để nhóm chốt khi
 
-- [ ] Hai câu có mục đích khác nhau và không lặp câu của thành viên khác.
-- [ ] Q3 dùng ít nhất hai tiêu chí độ sâu, có cách làm cụ thể.
-- [ ] Q4 đủ thiết kế đánh giá ML, gồm đầu vào, cách chia, mô hình, mốc so sánh, tiền xử lý, thước đo và phân tích lỗi.
-- [ ] Cả hai câu đều có người dùng kết quả, cột dữ liệu và ít nhất hai biểu đồ.
+- [x] Hai câu có mục đích khác nhau và không lặp câu của thành viên khác.
+- [x] Q3 dùng ít nhất hai tiêu chí độ sâu, có cách làm cụ thể.
+- [x] Q4 đủ thiết kế đánh giá ML, gồm đầu vào, cách chia, mô hình, mốc so sánh, tiền xử lý, thước đo và phân tích lỗi.
+- [x] Cả hai câu đều có người dùng kết quả, cột dữ liệu và ít nhất hai biểu đồ.
 
 [Notebook Q3](../../notebooks/02_analysis.ipynb) · [Notebook Q4](../../notebooks/03_ml_question.ipynb)
