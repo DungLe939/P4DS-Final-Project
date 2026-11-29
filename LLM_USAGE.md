@@ -210,7 +210,3 @@
   `RandomForestRegressor`).
 - **Phạm vi tác động:** Chỉ cập nhật mục nhật ký này; không sửa notebook,
   code, phân tích hoặc dữ liệu.
-
----
-
-> **[TODO - Nguyễn Ngọc Bảo An (24120254)]:** Bổ sung các lượt dùng LLM đáng kể với vai trò gia sư (nếu có) cho EDA, Câu 1 và Câu 2 theo đúng mẫu tiêu đề `## DD/MM/YYYY — ...` ở trên để khớp với Individual Reflection trong `notebooks/04_summary_reflection.ipynb`; xóa khối `[TODO]` này trước khi nộp.
