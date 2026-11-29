@@ -160,6 +160,31 @@
 - **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa notebook,
   code hoặc dữ liệu.
 
+
+## 27/11/2026 — Đánh giá tính cần thiết của bảng nhiệt phụ lục độ bất định trong Câu 4
+
+- **Công cụ:** Google Antigravity.
+- **Yêu cầu (tóm tắt):** Hỏi liệu bảng nhiệt phụ lục độ bất định (Hình 2.3 cũ)
+  trong Câu 4 có cần thiết giữ lại không.
+- **Cách sử dụng:** Giải thích hạn chế thống kê của ký hiệu `Δ ± nửa CI`
+  khi tóm tắt khoảng bootstrap phân vị bất đối xứng của tỷ số IQR, chỉ ra
+  sự trùng lặp thông tin với bảng `changes_30` cùng biểu đồ Funnel và phân
+  tích trường hợp nào mới cần giữ bảng phụ lục.
+- **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa notebook,
+  code hoặc dữ liệu trong lượt trao đổi đó.
+
+## 27/11/2026 — Phân tích nhược điểm trực quan của Forest plot hai khoảng tin cậy trong Câu 4
+
+- **Công cụ:** Google Antigravity.
+- **Yêu cầu (tóm tắt):** Hỏi nhận xét về biểu đồ Forest plot khoảng tin cậy
+  50%/95% của Câu 4 vì thấy hình chưa gọn bằng các biểu đồ còn lại.
+- **Cách sử dụng:** Giải thích các lỗi trực quan của phiên bản cũ (đoạn
+  bootstrap 50% đậm của nhóm mẫu nhỏ tách khỏi vạch 0 dễ gây hiểu nhầm ý
+  nghĩa dù khoảng 95% vẫn chứa 0; dấu chấm rỗng viền đậm làm nhóm ít mẫu
+  nổi ngang nhóm đông mẫu; chia 4 họ nghề cắt khúc biểu đồ) và gợi ý hai
+  hướng bố cục thay thế để người làm tự chọn.
+- **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa notebook,
+  code hoặc dữ liệu trong lượt trao đổi đó.
 ## 29/11/2026 — Giải thích tách tập Dev/Test và chống data leakage trong CV theo thời gian (Câu 6)
 
 - **Công cụ:** Google Antigravity.
@@ -188,6 +213,4 @@
 
 ---
 
-> **[TODO - Võ Nguyễn Việt Hoàng (24120249)]:** Bổ sung các lượt dùng LLM đáng kể với vai trò gia sư (nếu có) cho EDA, Câu 4 và Câu 5 theo đúng mẫu tiêu đề `## DD/MM/YYYY — ...` ở trên để khớp với Individual Reflection trong `notebooks/04_summary_reflection.ipynb`; xóa khối `[TODO]` này trước khi nộp.
->
 > **[TODO - Nguyễn Ngọc Bảo An (24120254)]:** Bổ sung các lượt dùng LLM đáng kể với vai trò gia sư (nếu có) cho EDA, Câu 1 và Câu 2 theo đúng mẫu tiêu đề `## DD/MM/YYYY — ...` ở trên để khớp với Individual Reflection trong `notebooks/04_summary_reflection.ipynb`; xóa khối `[TODO]` này trước khi nộp.

@@ -192,7 +192,15 @@ done
 - **Tài liệu đề xuất & đối chiếu câu hỏi ban đầu:** [`documents/opening-question/README.md`](documents/opening-question/README.md) (kèm bảng ánh xạ `Q1–Q6` sang `Câu 1–6`).
 - **Hướng dẫn dùng `nbdime` khi merge notebook:** [`documents/guide/nbdime.md`](documents/guide/nbdime.md).
 
-> **[TODO - Cả nhóm]:** Dán link bảng kế hoạch làm việc nhóm (Google Sheets / Trello / GitHub Projects) nếu có, và ghi rõ phân công chi tiết từng mục con trong [`01_collection_exploration.ipynb`](notebooks/01_collection_exploration.ipynb) & [`04_summary_reflection.ipynb`](notebooks/04_summary_reflection.ipynb) theo yêu cầu task breakdown ở Mục 4 đề PDF.
+- **Bảng quản lý công việc & theo dõi tiến độ nhóm:** [GitHub Issues — P4DS-Final-Project](https://github.com/DungLe939/P4DS-Final-Project/issues) và [Pull Requests](https://github.com/DungLe939/P4DS-Final-Project/pulls).
+
+### Phân công chi tiết các phần dùng chung
+
+| Hạng mục dùng chung | Lê Tấn Dũng (`24120290`) | Võ Nguyễn Việt Hoàng (`24120249`) | Nguyễn Ngọc Bảo An (`24120254`) |
+| :--- | :--- | :--- | :--- |
+| **Thiết lập repo & môi trường** | Khởi tạo repo, chuẩn hóa `environment.yml` (`min_ds-env`), cấu hình `nbdime`, tách chuỗi 6 notebook & quản lý PR/Issues | Đồng bộ bố cục đề mục, mục lục và kiểm tra tính nhất quán giữa các notebook | Rà soát chạy tương thích trên `min_ds-env` và kiểm tra đầu ra phần phụ trách |
+| **[`01_collection_exploration.ipynb`](notebooks/01_collection_exploration.ipynb)** | Mục 1 (nguồn gốc, giấy phép, thu thập), tổng quan dữ liệu, hoàn thiện biểu đồ & kết luận EDA dẫn sang 6 câu hỏi | Chuẩn hóa EDA theo ngữ nghĩa, kiểm tra ngoại lệ lương (`IQR`/cấp bậc), hồ sơ biến phân loại & kiểm tra trùng lặp | Khám phá chi tiết phân phối biến số (Mục 2.2) và tần suất biến phân loại (Mục 2.3) |
+| **[`04_summary_reflection.ipynb`](notebooks/04_summary_reflection.ipynb) & `slides.pdf`** | Khung tổng hợp 6 câu, viết Individual Reflection (Câu 3, 6), review PR chéo & trình bày Câu 3, 6 | Viết Individual Reflection (Câu 4, 5), cập nhật nhận xét phối hợp nhóm & trình bày Câu 4, 5 | Viết Individual Reflection (Câu 1, 2), rà soát tổng thể kết quả & trình bày Câu 1, 2 |
 
 ### Branching Strategy
 
