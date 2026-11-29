@@ -159,3 +159,9 @@
   giữa ở hai đầu khoảng lương, thiếu định danh và việc đã xem EDA 2025).
 - **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa notebook,
   code hoặc dữ liệu.
+
+---
+
+> **[TODO - Võ Nguyễn Việt Hoàng (24120249)]:** Bổ sung các lượt dùng LLM đáng kể với vai trò gia sư (nếu có) cho EDA, Câu 4 và Câu 5 theo đúng mẫu tiêu đề `## DD/MM/YYYY — ...` ở trên để khớp với Individual Reflection trong `notebooks/04_summary_reflection.ipynb`; xóa khối `[TODO]` này trước khi nộp.
+>
+> **[TODO - Nguyễn Ngọc Bảo An (24120254)]:** Bổ sung các lượt dùng LLM đáng kể với vai trò gia sư (nếu có) cho EDA, Câu 1 và Câu 2 theo đúng mẫu tiêu đề `## DD/MM/YYYY — ...` ở trên để khớp với Individual Reflection trong `notebooks/04_summary_reflection.ipynb`; xóa khối `[TODO]` này trước khi nộp.
