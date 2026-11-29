@@ -20,7 +20,7 @@ Trong cùng một chức danh, lương trung vị và độ rộng của nửa g
 - **Đối chiếu theo năm (D2).** Lập bảng cỡ mẫu, trung vị, P25, P75 và IQR theo chức danh, năm và cấp. Báo thay đổi từ 2024 sang 2025 theo điểm phần trăm. Mốc phụ 2023 gồm 5 chức danh có đủ 30 dòng ở từng cấp, tương ứng 10 ô.
 - **Đại lượng và mức bất định (D3, D5).** Tính `100 × (Senior / Mid − 1)` riêng cho trung vị và IQR, với `IQR = P75 − P25`. Lấy mẫu lại có hoàn lại 5.000 lần trong từng ô với seed cố định. Dùng phân vị 2,5% và 97,5% để lập khoảng bootstrap 95%. Bỏ lượt có mẫu số bằng 0 hoặc thiếu kết quả một trong hai năm khi tính hiệu.
 - **Thử ngưỡng khác (D6).** Nâng ngưỡng lên 50 dòng mỗi ô. Đối chiếu số chức danh, số ô, số dòng và số chức danh có mức chênh tăng hoặc giảm giữa hai ngưỡng. Phép thử cho thấy ảnh hưởng của việc bỏ nhóm ít mẫu lên kết quả chung.
-- **Trình bày.** Vẽ biểu đồ đường về chênh lệch trung vị theo hai năm và biểu đồ thanh đối chiếu thay đổi của trung vị và IQR. Báo khoảng bootstrap trong bảng kèm theo.
+- **Trình bày.** Vẽ bộ 3 biểu đồ gồm: Dumbbell so chênh lệch trung vị 2024–2025 kèm cột Δ (tô đậm khi |Δ| ≥ 10 pp), Forest plot Δ trung vị kèm khoảng bootstrap 95% tách 2 tầng mẫu đủ lớn (n ≥ 150) và mẫu nhỏ (n < 150) (hình chính), và Funnel plot |Δ| theo cỡ mẫu cho cả trung vị lẫn IQR kèm đường biên kỳ vọng ~1/√n.
 - **Giới hạn.** Khoảng bootstrap tính riêng theo nghề và chưa hiệu chỉnh đa so sánh. Mỗi năm có các dòng khảo sát riêng. Kết quả mô tả chênh lệch trong phạm vi đã lọc.
 
 ## Q4 — Gợi ý điền nhãn hình thức làm việc
