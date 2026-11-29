@@ -6,7 +6,7 @@
 
 **Nhóm:** 01 - The Three Bugs
 
-Hai câu hỏi và phương pháp dưới đây được trình bày trong [notebook phân tích](../../notebooks/02_analysis.ipynb). Câu non-ML vẫn cần phân tích sâu, không chỉ đếm hoặc so sánh trung bình rồi vẽ một hình.
+Hai câu hỏi và phương pháp dưới đây được trình bày trong [notebook phân tích](../../notebooks/02a_analysis_workmode_experience.ipynb). Câu non-ML vẫn cần phân tích sâu, không chỉ đếm hoặc so sánh trung bình rồi vẽ một hình.
 
 ## Các bước thực hiện
 

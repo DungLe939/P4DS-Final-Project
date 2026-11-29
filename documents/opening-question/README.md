@@ -1,5 +1,17 @@
 # Đề xuất câu hỏi cho Mục 3
 
+> [!NOTE]
+> **Ghi chú ánh xạ mã câu hỏi:** Các tài liệu trong thư mục `documents/opening-question/` ghi lại kế hoạch ban đầu theo mã cũ (`Q1–Q6`). Khi tổng hợp vào chuỗi notebook chính thức trong `notebooks/`, các câu hỏi được đánh số lại theo thứ tự trình bày **Câu 1 – Câu 6** như sau:
+>
+> | Mã ban đầu | Phụ trách | Mã chính thức | Notebook triển khai |
+> | :---: | :--- | :---: | :--- |
+> | `Q5` | Nguyễn Ngọc Bảo An | **Câu 1** | [`02a_analysis_workmode_experience.ipynb`](../../notebooks/02a_analysis_workmode_experience.ipynb#cau-hoi-1) |
+> | `Q6` | Nguyễn Ngọc Bảo An | **Câu 2** | [`02a_analysis_workmode_experience.ipynb`](../../notebooks/02a_analysis_workmode_experience.ipynb#cau-hoi-2) |
+> | `Q1` | Lê Tấn Dũng | **Câu 3** | [`02b_analysis_salary_gaps.ipynb`](../../notebooks/02b_analysis_salary_gaps.ipynb#cau-hoi-3) |
+> | `Q3` | Võ Nguyễn Việt Hoàng | **Câu 4** | [`02b_analysis_salary_gaps.ipynb`](../../notebooks/02b_analysis_salary_gaps.ipynb#cau-hoi-4) |
+> | `Q4` | Võ Nguyễn Việt Hoàng | **Câu 5** | [`03a_ml_workmode_prediction.ipynb`](../../notebooks/03a_ml_workmode_prediction.ipynb#cau-hoi-5) |
+> | `Q2` | Lê Tấn Dũng | **Câu 6** | [`03b_ml_salary_prediction.ipynb`](../../notebooks/03b_ml_salary_prediction.ipynb#cau-hoi-6) |
+
 Mỗi thành viên tự đề xuất hai câu hỏi, sau đó nhóm họp để chốt trước khi code phần phân tích.
 
 ## Phân công
