@@ -213,4 +213,20 @@
 
 ---
 
+## 29/11/2026 — Đối chiếu cách trình bày kết quả học máy trong 03a và 03b
+
+- **Công cụ:** OpenAI Codex.
+- **Yêu cầu (tóm tắt):** Xem notebook 03a đã đầy đủ các ý và dễ theo dõi như 03b chưa.
+- **Cách sử dụng:** Đối chiếu mục lục, phần giải thích phương pháp và các kết quả đã lưu của hai notebook. Giải thích bảng tỷ lệ sai theo cấp kinh nghiệm cho biết nhóm nào sai nhiều nhưng chưa xác định được nguyên nhân, và gợi ý vị trí đặt nhận xét để người đọc đối chiếu với bảng, hình.
+
+---
+
+## 29/11/2026 — Giải thích cách đọc kết quả phân loại trong 03a
+
+- **Công cụ:** OpenAI Codex.
+- **Yêu cầu (tóm tắt):** Sau khi chỉnh cách trình bày, 03a còn điểm nào cần làm rõ so với 03b?
+- **Cách sử dụng:** Đọc code và output đã lưu để giải thích phạm vi đánh giá trên bản ghi đã biết nhãn, phân biệt precision với recall của lớp Remote và đối chiếu cách trình bày quyết định chọn mô hình trong hai notebook.
+
+---
+
 > **[TODO - Nguyễn Ngọc Bảo An (24120254)]:** Bổ sung các lượt dùng LLM đáng kể với vai trò gia sư (nếu có) cho EDA, Câu 1 và Câu 2 theo đúng mẫu tiêu đề `## DD/MM/YYYY — ...` ở trên để khớp với Individual Reflection trong `notebooks/04_summary_reflection.ipynb`; xóa khối `[TODO]` này trước khi nộp.
