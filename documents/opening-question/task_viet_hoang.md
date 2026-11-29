@@ -41,4 +41,4 @@ Với bản ghi khảo sát thiếu `work_mode` nhưng đã có sáu đầu vào
 - [x] Q4 đủ thiết kế đánh giá ML, gồm đầu vào, cách chia, mô hình, mốc so sánh, tiền xử lý, thước đo và phân tích lỗi.
 - [x] Cả hai câu đều có người dùng kết quả, cột dữ liệu và ít nhất hai biểu đồ.
 
-[Notebook Q3](../../notebooks/02_analysis.ipynb) · [Notebook Q4](../../notebooks/03_ml_question.ipynb)
+[Notebook Q3](../../notebooks/02b_analysis_salary_gaps.ipynb#cau-hoi-4) · [Notebook Q4](../../notebooks/03a_ml_workmode_prediction.ipynb#cau-hoi-5)
