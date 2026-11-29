@@ -250,3 +250,11 @@
 - **Kiểm tra:** Chạy lệnh Python kiểm tra `data/ai_jobs_salaries_clean.csv` và đọc các bảng vai trò cột cùng kết quả EDA đã lưu trong `01_collection_exploration.ipynb`, `02a`, `02b`, `03a`, `03b`.
 - **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa notebook, slide, code phân tích, tài liệu câu hỏi hoặc dữ liệu.
 
+## 29/11/2026 — Giải thích khái niệm và cách áp dụng tiêu chí D4, D6 trong Câu 3
+
+- **Công cụ:** Google Antigravity.
+- **Yêu cầu (tóm tắt):** Hỏi định nghĩa và ý nghĩa của hai tiêu chí `D4` và `D6`.
+- **Cách sử dụng:** Đối chiếu bảng tiêu chí `D1–D6` trong `documents/opening-question/README.md` và phần triển khai Câu 3 trong `notebooks/02b_analysis_salary_gaps.ipynb`; giải thích khái niệm kiểm soát yếu tố gây nhiễu (`D4 — Controlling for a confounder`) và kiểm tra độ bền kết quả (`D6 — Robustness check`), gắn với cách chia ô `experience_level × work_mode` và hai kịch bản lọc (`company_size == "M"`, loại `2,65%` ngoại lệ lương) trong Câu 3.
+- **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa notebook, slide, code phân tích, tài liệu câu hỏi hoặc dữ liệu.
+
+
