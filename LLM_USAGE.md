@@ -227,3 +227,26 @@
 - **Yêu cầu (tóm tắt):** Sau khi chỉnh cách trình bày, 03a còn điểm nào cần làm rõ so với 03b?
 - **Cách sử dụng:** Đọc code và output đã lưu để giải thích phạm vi đánh giá trên bản ghi đã biết nhãn, phân biệt precision với recall của lớp Remote và đối chiếu cách trình bày quyết định chọn mô hình trong hai notebook.
 
+## 29/11/2026 — Giải thích lý do Câu 3 so theo từng `job_title` thay vì theo `role_family`
+
+- **Công cụ:** Google Antigravity.
+- **Yêu cầu (tóm tắt):** Hỏi xác nhận Câu 3 có đang so sánh theo nhóm họ nghề (`family group` / `role_family`) hay không, và lý do không so theo họ mà lại so theo từng chức danh (`job_title`).
+- **Cách sử dụng:** Đối chiếu `notebooks/02b_analysis_salary_gaps.ipynb`, `notebooks/01_collection_exploration.ipynb`, `documents/opening-question/task_dung.md` và `data/data_dictionary.md`; giải thích Câu 3 lọc trực tiếp theo 4 giá trị `job_title` cụ thể (`Machine Learning Engineer`, `AI Engineer`, `Data Engineer`, `Data Scientist`) và chia nhóm so sánh theo `experience_level × work_mode` (`D4`), đồng thời giải thích 4 lý do không dùng `role_family` (tỷ lệ `Other / Unclassified` chiếm `56,37%` bỏ sót nhiều chức danh AI/ML, mỗi `role_family` gộp các chức danh phụ hoặc quản lý có mặt bằng lương khác nhau gây nguy cơ lệch cơ cấu qua năm, cần tách riêng `Machine Learning Engineer` và `AI Engineer` vì cỡ mẫu và mức lương khác nhau, và giữ đúng `job_title` giúp kết luận bám sát đối tượng tham chiếu nghề nghiệp nhưng phải chấp nhận phạm vi giới hạn ở đúng 4 chức danh được chọn).
+- **Kiểm tra:** Chạy lệnh Python đọc `data/ai_jobs_salaries_clean.csv` và output đã lưu ở Cell 8 của `02b_analysis_salary_gaps.ipynb` để đối chiếu số bản ghi `Other / Unclassified` chứa từ khóa AI/ML (`1.493` dòng, `48` chức danh) cùng số lượng và trung vị minh họa của các `job_title` bên trong 4 `role_family` trên tập `FT`, `US/US`, `2023–2025` (chỉ để minh họa việc trộn chức danh trong họ, không tính lại kết quả Câu 3).
+- **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa notebook, code, phân tích, tài liệu câu hỏi hoặc dữ liệu.
+
+## 29/11/2026 — Giải thích kiểm tra độ nhạy (D6) và đối chiếu tham chiếu trong Câu 3
+
+- **Công cụ:** Google Antigravity.
+- **Yêu cầu (tóm tắt):** Giải thích ý thứ hai về kiểm tra độ nhạy (`D6` và phần đối chiếu trong câu hỏi Câu 3 ở `02b_analysis_salary_gaps.ipynb`).
+- **Cách sử dụng:** Đọc các cell và kết quả đã lưu ở Mục `1.6–1.8` của `notebooks/02b_analysis_salary_gaps.ipynb` cùng định nghĩa tiêu chí `D6` trong `documents/opening-question/README.md`; giải thích mục đích chung của kiểm tra độ nhạy `D6`, phân tích từng kịch bản (`company_size == "M"` kèm lưu ý `12/33` ô `Đầu vào không đổi`, và loại `2,65%` bản ghi `salary_outlier_flag = True` giải thích vì sao vẫn ảnh hưởng tới độ dốc `pp` của `Machine Learning Engineer` dù phép đo chính dùng trung vị), đồng thời phân biệt với phần so sánh bổ sung khi đổi chức danh tham chiếu sang `Data Scientist`.
+- **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa notebook, code, phân tích, tài liệu câu hỏi hoặc dữ liệu.
+
+## 29/11/2026 — Giải thích cách rút gọn và chọn các trường dữ liệu chính từ 17 cột để thuyết trình
+
+- **Công cụ:** Google Antigravity.
+- **Yêu cầu (tóm tắt):** Hỏi khi trình bày đồ án không thể liệt kê hết 17 trường dữ liệu thì nên chọn những trường chính nào.
+- **Cách sử dụng:** Đối chiếu danh sách 17 cột trong `notebooks/01_collection_exploration.ipynb` và `data/data_dictionary.md` với vai trò thực tế của từng cột ở các notebook `02a_analysis_workmode_experience.ipynb`, `02b_analysis_salary_gaps.ipynb`, `03a_ml_workmode_prediction.ipynb` và `03b_ml_salary_prediction.ipynb`; giải thích cách gom và lược 8 cột trùng lặp/phụ trợ (3 cặp mã–nhãn trùng 1–1, 2 cột tiền tệ gốc đã có `salary_in_usd`, cờ `salary_outlier_flag` dùng cho kiểm tra độ nhạy, và `role_family`/`isco_group_hint` bị thiếu phủ `56,37%`), từ đó đề xuất cách trình bày theo 5 trường xương sống (`salary_in_usd`, `job_title`, `experience_level`, `work_mode`, `work_year`) và 4 trường bối cảnh/lọc phạm vi (`company_location`, `employee_residence`, `company_size`, `employment_type`).
+- **Kiểm tra:** Chạy lệnh Python kiểm tra `data/ai_jobs_salaries_clean.csv` và đọc các bảng vai trò cột cùng kết quả EDA đã lưu trong `01_collection_exploration.ipynb`, `02a`, `02b`, `03a`, `03b`.
+- **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa notebook, slide, code phân tích, tài liệu câu hỏi hoặc dữ liệu.
+
