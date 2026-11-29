@@ -39,3 +39,5 @@ dataset.zip
 
 # Local symlinked agent skills
 .agents/skills/
+
+.private/

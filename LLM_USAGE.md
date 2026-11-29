@@ -185,6 +185,31 @@
   hướng bố cục thay thế để người làm tự chọn.
 - **Phạm vi tác động:** Chỉ bổ sung mục nhật ký này; không sửa notebook,
   code hoặc dữ liệu trong lượt trao đổi đó.
+## 29/11/2026 — Giải thích tách tập Dev/Test và chống data leakage trong CV theo thời gian (Câu 6)
+
+- **Công cụ:** Google Antigravity.
+- **Yêu cầu (tóm tắt):** Giải thích nội dung Mục `2.1.2.4` (tách `Dev`/`Test`)
+  và Mục `2.1.3` (tránh data leakage từ tương lai vào `train_fold` khi chạy CV)
+  trong `notebooks/03b_ml_salary_prediction.ipynb`.
+- **Cách sử dụng:** Đọc lại ngữ cảnh Câu 6 trong
+  `notebooks/03b_ml_salary_prediction.ipynb` (Cell 15–39, 42, 50, 53); giải thích
+  sự khác biệt giữa chia theo thời gian với chia ngẫu nhiên `80/20` (tránh rò rỉ
+  mặt bằng lương và danh mục `job_title` của năm `2025`, nơi `Test 2025` có
+  `5,54%` dòng mang chức danh chưa gặp), làm rõ vai trò `dev_df` (`47,12%`) và
+  `test_df` (`52,88%`), đồng thời chỉ rõ 3 thứ bị rò rỉ nếu chạy CV ngẫu nhiên
+  trong `dev_df`: nhãn lương `2024` (chiếm `23.384 / 28.061` dòng của `dev_df`)
+  và cùng năm lọt vào Train khi chấm năm trước, từ vựng `job_title` mới ở
+  tương lai làm `OneHotEncoder` biết trước (che mất `10,93%` và `43,21%`
+  `unseen` ở `Val 2023`/`2024`), và nguy cơ chọn sai siêu tham số (như `alpha`
+  hoặc độ sâu cây) khi kiểm định chéo; đồng thời làm rõ khác biệt giữa
+  *feature leakage* (không đưa `salary_in_usd` vào `X`) với *temporal target
+  leakage* (mô hình học `intercept`, hệ số hoặc trung vị/trung bình từ `y_train`
+  của năm tương lai khi `fit`); giải thích cơ chế huấn luyện cụ thể bên trong
+  `Pipeline` (`OneHotEncoder`, mục tiêu tối ưu bình phương sai số + điều chuẩn L2
+  của `Ridge`, quá trình bootstrap + chia nhánh giảm phương sai đến lá của
+  `RandomForestRegressor`).
+- **Phạm vi tác động:** Chỉ cập nhật mục nhật ký này; không sửa notebook,
+  code, phân tích hoặc dữ liệu.
 
 ---
 
